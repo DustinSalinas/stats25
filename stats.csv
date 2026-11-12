@@ -165,7 +165,7 @@ Specimen_BD_11;Cooktouille;Cooktouille;250;1920;720;1080;720;1080;LEGEND;ability
 Specimen_BD_12;Thanaconda;Thanaconda;230;2093;841;1361;841;1361;LEGEND;ability_weaken;ability_weaken_plus;-28;-40
 Specimen_BD_13;Bloodsquito;Sangresquito;130;860;594;885;594;885;LEGEND;ability_slash;ability_slash_plus;-60;-100
 Specimen_BD_14;Greensward Rager;Lapin Zombie;215;2386;684;1086;684;1086;LEGEND;ability_retaliate;ability_retaliate_plus;-30;-50
-Specimen_BD_15;No Name;No Name;100;1000;100;150;100;150;BASIC;ability_shield;ability_shield_plus;20;30
+Specimen_BD_15;Necrotic Carcass;Cascara Necrotica;240;1894;1644;2521;1644;2521;HEROIC;ability_weaken;ability_weaken_plus;20;30
 Specimen_BD_99;Tengu;Tengu;230;1977;491;737;491;737;LEGEND;ability_retaliate;ability_retaliate_plus;-40;-60
 Specimen_BE_01;Ghostmonaut;Fantasmonauta;260;1981;576;864;576;864;BINGO;ability_regen;ability_regen_plus;25;48
 Specimen_BE_02;Caprika;Caprika;150;1837;531;1055;531;1055;ZODIAC;ability_regen;ability_regen_plus;30;60
