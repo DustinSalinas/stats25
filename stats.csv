@@ -426,6 +426,7 @@ Specimen_EB_10;Gakarian;Gakarian;155;1939;458;717;458;717;LEGEND;ability_strengt
 Specimen_EB_11;Aubraea Mutantula;Aubraea Mutantula;180;1985;528;892;528;892;LEGEND;ability_regen;ability_regen_plus;27;45
 Specimen_EB_12;Starfarer Medic;Medico Astral;150;1891;447;1015;447;1015;PVP;ability_strengthen;ability_strengthen_plus;10;38
 Specimen_EB_13;Xinomas;Xinomas;185;3779;910;2032;910;2032;CAPTAINPEACE;ability_shield;ability_shield_plus;24;32
+Specimen_EB_14;The Botanist;El botánico;145;755;1157;775;910;1157;LEGEND;ability_weaken;ability_weaken_plus;-22;-40
 Specimen_EB_15;No Name;No Name;100;1000;100;150;100;150;BASIC;ability_shield;ability_shield_plus;20;30
 Specimen_EB_99;Diablo;Diablo;300;3874;1594;2494;1594;2494;CAPTAINPEACE;ability_strengthen;ability_strengthen_plus;23;34
 Specimen_EC_01;Bounty Bug;Sundance Bug;190;1403;366;549;366;549;BINGO;ability_strengthen;ability_strengthen_plus;20;35
@@ -472,6 +473,7 @@ Specimen_EE_10;Extra Terrorcycle;E.T.-Liot;140;2125;469;703;270:AOE;404:AOE;LEGE
 Specimen_EE_11;Gestalt Asteroid;Asteroide Gestalt;160;2419;721;1443;721:AOE;721:AOE;LEGEND;ability_regen;ability_regen_plus;15;40
 Specimen_EE_12;Polaris;Polaris;190;3935;831;2431;604:AOE;1649:AOE;CAPTAINPEACE;ability_shield;ability_shield_plus;30;50
 Specimen_EE_13;Orbital Nexus;Nexo Orbital;255;2566;1184;1661;821:AOE;1234:AOE;HEROIC;ability_shield;ability_shield_plus;32;48
+Specimen_EE_14;Astero, Spacelord;Astero, Señor del Espacio;280;3857;2026;3213;1486:AOE;2126:AOE;CAPTAINPEACE;ability_retaliate;ability_retaliate_plus;-20;-40
 Specimen_EE_15;No Name;No Name;100;1000;100;150;100;150;BASIC;ability_shield;ability_shield_plus;20;30
 Specimen_EE_99;Irreality Animus;Animus de Irrealidad;150;4578;1109;1863;554:AOE;1131:AOE;CAPTAINPEACE;ability_regen;ability_regen_plus;20;30
 Specimen_EF_01;Nebulon;Nebulon;170;1318;322;484;322;484;BINGO;ability_strengthen;ability_strengthen_plus;20;35
